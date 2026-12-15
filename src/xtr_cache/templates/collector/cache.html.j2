@@ -9,7 +9,7 @@
   credential was kept as `******`.
 #}
 {% block toolbar %}
-{% from "@xtr_web_profiler/profiler/toolbar_item.html.j2" import toolbar_item %}
+{% from "@web_profiler/profiler/toolbar_item.html.j2" import toolbar_item %}
 {% set totals = collector.data.get("totals") or {} %}
 {% set hits = totals.get("hits") or 0 %}
 {% set misses = totals.get("misses") or 0 %}

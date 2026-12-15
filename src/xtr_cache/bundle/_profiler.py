@@ -23,7 +23,7 @@ from xtr_cache.data_collector import (
 __all__ = ["PoolTracer", "register_profiler"]
 
 _NAME: Final = "cache"
-_TEMPLATE: Final = "@xtr_cache/collector/cache.html.j2"
+_TEMPLATE: Final = "@cache/collector/cache.html.j2"
 _PRIORITY: Final = 275
 
 
